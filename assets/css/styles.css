@@ -858,3 +858,6 @@ mark.todo { background: rgba(255,181,71,.16); color: #b86b00; border-radius: 5px
 .svc-build li{display:block}
 .svc-build li span{display:block}
 .svc-page-grid{margin-top:48px}
+
+/* GitHub mark is black: invert on dark theme */
+[data-theme="dark"] .bi-github{filter:invert(1)}
