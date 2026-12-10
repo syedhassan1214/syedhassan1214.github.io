@@ -1,6 +1,6 @@
 # StackHive — Syed Hassan
 
-> StackHive, founded by Syed Hassan, builds AI and machine learning systems, n8n and WhatsApp automations, Flutter apps and full-stack web platforms. Based in Lahore, Pakistan, working with clients worldwide.
+> StackHive by Syed Hassan builds AI and ML systems, n8n and WhatsApp automation, Flutter apps and SaaS dashboards. Based in Lahore, serving clients worldwide.
 
 ## Contact
 - Website: https://syedhassan1214.github.io/
@@ -10,11 +10,11 @@
 - GitHub: https://github.com/syedhassan1214
 
 ## Services
-- AI & ML Systems: Custom AI agents and machine-learning features that handle conversations, decisions and actions across WhatsApp, web and internal tools, grounded in your data and safe by design.
-- Automation Infrastructure: n8n, Make and Zapier systems that connect your CRM, email, payments and data so work moves without people copying and pasting.
-- Product Engineering: Mobile apps and web platforms built to launch fast and scale cleanly: one Flutter codebase for iOS and Android, modern full-stack web.
-- Product Design: Research-led UI/UX design in Figma: user flows, wireframes, high-fidelity interfaces and design systems that developers can build exactly.
-- Growth Platforms: High-performance websites, SEO foundations and marketing automation that turn traffic into qualified pipeline.
+- [AI & Machine Learning Development](https://syedhassan1214.github.io/services/ai-ml-development/): Custom AI agents, RAG chatbots and machine learning models built by Syed Hassan in Lahore, Pakistan. Fixed scope, tested, deployed and handed over.
+- [n8n & WhatsApp Automation](https://syedhassan1214.github.io/services/n8n-automation/): n8n workflow automation, WhatsApp AI agents and API integrations that remove manual work. Built and maintained by Syed Hassan, n8n developer in Pakistan.
+- [Flutter App Development](https://syedhassan1214.github.io/services/flutter-app-development/): Cross-platform Flutter apps for iOS and Android, from MVP to app store. Firebase or Supabase backend, AI features and clean handover. Based in Lahore.
+- [SaaS, Dashboard & Full-Stack Web Development](https://syedhassan1214.github.io/services/saas-dashboard-development/): Custom SaaS platforms, admin dashboards and full-stack web apps with secure login, roles, payments and reporting. Built by Syed Hassan, full-stack developer.
+- [Healthcare Software & Medical AI](https://syedhassan1214.github.io/services/healthcare-software-development/): Clinic and hospital software, patient follow-up automation and medical AI models. Built by Syed Hassan, developer of the ThyroCheck AI prediction system.
 
 ## Case studies
 - [ThyroCheck AI](https://syedhassan1214.github.io/work/thyrocheck-ai/): An end-to-end machine learning system that predicts thyroid disease from TSH, T3, TT4, T4U and FTI values plus patient history, deployed as a live dashboard where no patient data leaves the device.
