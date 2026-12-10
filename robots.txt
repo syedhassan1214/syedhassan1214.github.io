@@ -1,0 +1,6 @@
+# https://syedhassan1214.github.io
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://syedhassan1214.github.io/sitemap.xml

@@ -1,0 +1,33 @@
+# StackHive — Syed Hassan
+
+> StackHive, founded by Syed Hassan, builds AI and machine learning systems, n8n and WhatsApp automations, Flutter apps and full-stack web platforms. Based in Lahore, Pakistan, working with clients worldwide.
+
+## Contact
+- Website: https://syedhassan1214.github.io/
+- Email: hassannawaiz12@gmail.com
+- WhatsApp: https://wa.me/923028344138
+- LinkedIn: https://www.linkedin.com/in/syed-hassan-a15a5537b
+- GitHub: https://github.com/syedhassan1214
+
+## Services
+- AI & ML Systems: Custom AI agents and machine-learning features that handle conversations, decisions and actions across WhatsApp, web and internal tools, grounded in your data and safe by design.
+- Automation Infrastructure: n8n, Make and Zapier systems that connect your CRM, email, payments and data so work moves without people copying and pasting.
+- Product Engineering: Mobile apps and web platforms built to launch fast and scale cleanly: one Flutter codebase for iOS and Android, modern full-stack web.
+- Product Design: Research-led UI/UX design in Figma: user flows, wireframes, high-fidelity interfaces and design systems that developers can build exactly.
+- Growth Platforms: High-performance websites, SEO foundations and marketing automation that turn traffic into qualified pipeline.
+
+## Case studies
+- [ThyroCheck AI](https://syedhassan1214.github.io/work/thyrocheck-ai/): An end-to-end machine learning system that predicts thyroid disease from TSH, T3, TT4, T4U and FTI values plus patient history, deployed as a live dashboard where no patient data leaves the device.
+- [DPT Visual Academy](https://syedhassan1214.github.io/work/dpt-visual-academy/): A visual-first, AI-powered learning platform covering all 10 semesters and 63 subjects of the DPT curriculum, with 3D anatomy, simulators, gamification and explanations in five languages.
+- [Property & Construction Platform](https://syedhassan1214.github.io/work/property-platform/): A production full-stack platform built on contract for a property and construction company (client name under NDA): five business modules, an administration system, a secured Supabase database and English and Urdu pages.
+- [AI Automation Suite (n8n)](https://syedhassan1214.github.io/work/n8n-automation-suite/): A set of production n8n workflows for small businesses: customer support on WhatsApp, an email agent that reads, sorts and drafts replies, and a YouTube pipeline from idea to scheduled upload.
+- [Haq Dost](https://syedhassan1214.github.io/work/haq-dost/): A Flutter app that gives everyday legal guidance: ask by voice or text, get a plain-language answer, keep a case history, find a lawyer and export a PDF summary.
+- [CareerUp AI](https://syedhassan1214.github.io/work/careerup-ai/): A browser-based tool that rewrites a resume for a target job, gives an ATS score, writes tailored cover letters and preps interview answers, with a free tier and local payment options.
+- [Sign Detector](https://syedhassan1214.github.io/work/sign-detector/): A CNN trained on Sign MNIST (24 ASL letters) and deployed to Flutter with TensorFlow Lite. It reads the hand from the live camera and predicts the letter in milliseconds.
+- [GPU & Parallel Computing Lab](https://syedhassan1214.github.io/work/gpu-computing-lab/): Benchmarked the same Random Forest on one CPU core, all cores and RAPIDS cuML on an NVIDIA T4, compared CUDA strategies for tree-model inference and explored distributed computing with OpenMPI.
+- [My Personal AI](https://syedhassan1214.github.io/work/my-personal-ai/): A Streamlit assistant powered by the Groq API with chat memory, task tracking and live DuckDuckGo search.
+
+## Writing
+- [How to Automate WhatsApp Customer Support with AI (Without Losing the Human Touch)](https://syedhassan1214.github.io/blog/automate-whatsapp-customer-support-with-ai/)
+- [n8n vs Zapier vs Make: Which Automation Tool Should Your Business Use?](https://syedhassan1214.github.io/blog/n8n-vs-zapier-vs-make/)
+- [How to Plan a Flutter MVP That Launches in Weeks, Not Months](https://syedhassan1214.github.io/blog/plan-a-flutter-mvp/)
