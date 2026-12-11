@@ -31,3 +31,6 @@
 - [How to Automate WhatsApp Customer Support with AI (Without Losing the Human Touch)](https://syedhassan1214.github.io/blog/automate-whatsapp-customer-support-with-ai/)
 - [n8n vs Zapier vs Make: Which Automation Tool Should Your Business Use?](https://syedhassan1214.github.io/blog/n8n-vs-zapier-vs-make/)
 - [How to Plan a Flutter MVP That Launches in Weeks, Not Months](https://syedhassan1214.github.io/blog/plan-a-flutter-mvp/)
+
+## CV
+- [CV · Syed Hassan](https://syedhassan1214.github.io/cv/): Experience, selected projects with results, skills and education, with a one-page PDF download.
