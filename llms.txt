@@ -1,9 +1,10 @@
 # StackHive — Syed Hassan
 
-> StackHive by Syed Hassan builds AI and ML systems, n8n and WhatsApp automation, Flutter apps and SaaS dashboards. Based in Lahore, serving clients worldwide.
+> Syed Hassan (StackHive) builds WhatsApp booking, reminder and patient follow-up systems for private clinics, plus medical AI like ThyroCheck AI. He also builds AI agents, n8n automation, Flutter apps and SaaS dashboards. Based in Lahore, Pakistan.
 
 ## Contact
 - Website: https://syedhassan1214.github.io/
+- All work and services: https://syedhassan1214.github.io/work/
 - Email: hassannawaiz12@gmail.com
 - WhatsApp: https://wa.me/923028344138
 - LinkedIn: https://www.linkedin.com/in/syed-hassan-a15a5537b
