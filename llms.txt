@@ -25,10 +25,12 @@
 - [Haq Dost](https://syedhassan1214.github.io/work/haq-dost/): A Flutter app that gives everyday legal guidance: ask by voice or text, get a plain-language answer, keep a case history, find a lawyer and export a PDF summary.
 - [CareerUp AI](https://syedhassan1214.github.io/work/careerup-ai/): A browser-based tool that rewrites a resume for a target job, gives an ATS score, writes tailored cover letters and preps interview answers, with a free tier and local payment options.
 - [Sign Detector](https://syedhassan1214.github.io/work/sign-detector/): A CNN trained on Sign MNIST (24 ASL letters) and deployed to Flutter with TensorFlow Lite. It reads the hand from the live camera and predicts the letter in milliseconds.
+- [UrduLex](https://syedhassan1214.github.io/work/urdulex/): An open benchmark for finding the right Pakistani law section from English and Roman Urdu questions (1,395 sections, 7 Acts, 5,266 questions). BM25 plus a from-scratch character 3-gram model reach Recall@5 0.54 on 339 test questions; the test set is AI-reviewed, not human-verified.
 - [GPU & Parallel Computing Lab](https://syedhassan1214.github.io/work/gpu-computing-lab/): Benchmarked the same Random Forest on one CPU core, all cores and RAPIDS cuML on an NVIDIA T4, compared CUDA strategies for tree-model inference and explored distributed computing with OpenMPI.
 - [My Personal AI](https://syedhassan1214.github.io/work/my-personal-ai/): A Streamlit assistant powered by the Groq API with chat memory, task tracking and live DuckDuckGo search.
 
 ## Writing
+- [What Is RAG? How to Build an AI Chatbot That Answers From Your Own Documents](https://syedhassan1214.github.io/blog/what-is-rag-chatbot-for-your-business-documents/)
 - [How to Automate WhatsApp Customer Support with AI (Without Losing the Human Touch)](https://syedhassan1214.github.io/blog/automate-whatsapp-customer-support-with-ai/)
 - [n8n vs Zapier vs Make: Which Automation Tool Should Your Business Use?](https://syedhassan1214.github.io/blog/n8n-vs-zapier-vs-make/)
 - [How to Plan a Flutter MVP That Launches in Weeks, Not Months](https://syedhassan1214.github.io/blog/plan-a-flutter-mvp/)
